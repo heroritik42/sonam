@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SONAM - 3D Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Mouse Trail Container -->
+    <div class="trail-container" id="trailContainer"></div>
+
+    <!-- Dynamic Background -->
+    <div class="bg-animation">
+        <div class="gradient-circle"></div>
+        <div class="gradient-circle"></div>
+        <div class="gradient-circle"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress">
+        <div class="progress-bar"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">SONAM</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <!-- Glitch Effect 3D Text -->
+            <h1 class="glitch" data-text="SONAM">SONAM</h1>
+            <p class="subtitle">Experience the Magic of 3D</p>
+            <div class="hero-buttons">
+                <a href="#gallery" class="btn btn-primary">View Gallery</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+        
+        <!-- Floating 3D Cards in Hero -->
+        <div class="hero-cards">
+            <div class="floating-card" data-tilt>
+                <img src="625146234_908660075194043_3312844751090318773_n.jpg" alt="Sonam Photo 1">
+                <div class="card-reflection"></div>
+            </div>
+            <div class="floating-card" data-tilt>
+                <img src="627902480_892989716930199_8455521140445416770_n.jpg" alt="Sonam Photo 2">
+                <div class="card-reflection"></div>
+            </div>
+            <div class="floating-card" data-tilt>
+                <img src="628031479_888057813966407_3965567466740666121_n.jpg" alt="Sonam Photo 3">
+                <div class="card-reflection"></div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </section>
+
+    <!-- 3D Photo Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="section-header">
+            <h2 class="section-title">3D Photo Gallery</h2>
+            <p class="section-subtitle">Explore my photos in stunning 3D</p>
+        </div>
+
+        <!-- 3D Carousel -->
+        <div class="carousel-container">
+            <div class="carousel" id="carousel">
+                <div class="carousel-item">
+                    <div class="holographic-card">
+                        <img src="629295961_26209903478605424_355588507229862224_n.jpg" alt="Sonam Photo 4">
+                        <div class="holographic-overlay"></div>
+                        <div class="card-glow"></div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="holographic-card">
+                        <img src="630125349_2085674625527572_5746187950318147462_n.jpg" alt="Sonam Photo 5">
+                        <div class="holographic-overlay"></div>
+                        <div class="card-glow"></div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="holographic-card">
+                        <img src="625146234_908660075194043_3312844751090318773_n.jpg" alt="Sonam Photo 1">
+                        <div class="holographic-overlay"></div>
+                        <div class="card-glow"></div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="holographic-card">
+                        <img src="627902480_892989716930199_8455521140445416770_n.jpg" alt="Sonam Photo 2">
+                        <div class="holographic-overlay"></div>
+                        <div class="card-glow"></div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="holographic-card">
+                        <img src="628031479_888057813966407_3965567466740666121_n.jpg" alt="Sonam Photo 3">
+                        <div class="holographic-overlay"></div>
+                        <div class="card-glow"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Carousel Controls -->
+            <button class="carousel-btn prev" id="prevBtn">❮</button>
+            <button class="carousel-btn next" id="nextBtn">❯</button>
+        </div>
+
+        <!-- 3D Rotating Cube Section -->
+        <section class="cube-section">
+            <h2 class="section-title">3D Rotating Gallery</h2>
+            <p class="section-subtitle">Drag to rotate the cubes</p>
+            
+            <div class="cube-container">
+                <div class="cube-wrapper" id="cubeWrapper1">
+                    <div class="cube">
+                        <div class="cube-face front">
+                            <img src="625146234_908660075194043_3312844751090318773_n.jpg" alt="Photo 1">
+                        </div>
+                        <div class="cube-face back">
+                            <img src="627902480_892989716930199_8455521140445416770_n.jpg" alt="Photo 2">
+                        </div>
+                        <div class="cube-face right">
+                            <img src="628031479_888057813966407_3965567466740666121_n.jpg" alt="Photo 3">
+                        </div>
+                        <div class="cube-face left">
+                            <img src="629295961_26209903478605424_355588507229862224_n.jpg" alt="Photo 4">
+                        </div>
+                        <div class="cube-face top"></div>
+                        <div class="cube-face bottom"></div>
+                    </div>
+                </div>
+                
+                <div class="cube-wrapper" id="cubeWrapper2">
+                    <div class="cube">
+                        <div class="cube-face front">
+                            <img src="630125349_2085674625527572_5746187950318147462_n.jpg" alt="Photo 5">
+                        </div>
+                        <div class="cube-face back">
+                            <img src="625146234_908660075194043_3312844751090318773_n.jpg" alt="Photo 1">
+                        </div>
+                        <div class="cube-face right">
+                            <img src="627902480_892989716930199_8455521140445416770_n.jpg" alt="Photo 2">
+                        </div>
+                        <div class="cube-face left">
+                            <img src="628031479_888057813966407_3965567466740666121_n.jpg" alt="Photo 3">
+                        </div>
+                        <div class="cube-face top"></div>
+                        <div class="cube-face bottom"></div>
+                    </div>
+                </div>
+                
+                <div class="cube-wrapper" id="cubeWrapper3">
+                    <div class="cube">
+                        <div class="cube-face front">
+                            <img src="629295961_26209903478605424_355588507229862224_n.jpg" alt="Photo 4">
+                        </div>
+                        <div class="cube-face back">
+                            <img src="630125349_2085674625527572_5746187950318147462_n.jpg" alt="Photo 5">
+                        </div>
+                        <div class="cube-face right">
+                            <img src="625146234_908660075194043_3312844751090318773_n.jpg" alt="Photo 1">
+                        </div>
+                        <div class="cube-face left">
+                            <img src="627902480_892989716930199_8455521140445416770_n.jpg" alt="Photo 2">
+                        </div>
+                        <div class="cube-face top"></div>
+                        <div class="cube-face bottom"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cube-controls">
+                <button class="cube-btn" id="autoRotate">Auto Rotate</button>
+                <button class="cube-btn" id="stopRotate">Stop</button>
+            </div>
+        </section>
+
+        <!-- 3D Grid Gallery -->
+        <div class="gallery-grid">
+            <div class="gallery-item tilt-card" data-tilt>
+                <div class="card-container">
+                    <img src="625146234_908660075194043_3312844751090318773_n.jpg" alt="Sonam Photo 1">
+                    <div class="card-overlay">
+                        <h3>Beautiful Moment</h3>
+                        <p>Click to explore</p>
+                    </div>
+                    <div class="card-shine"></div>
+                    <div class="card-border"></div>
+                </div>
+                <div class="mirror-reflection">
+                    <img src="625146234_908660075194043_3312844751090318773_n.jpg" alt="Reflection">
+                </div>
+            </div>
+
+            <div class="gallery-item tilt-card" data-tilt>
+                <div class="card-container">
+                    <img src="627902480_892989716930199_8455521140445416770_n.jpg" alt="Sonam Photo 2">
+                    <div class="card-overlay">
+                        <h3>Stunning View</h3>
+                        <p>Hover to interact</p>
+                    </div>
+                    <div class="card-shine"></div>
+                    <div class="card-border"></div>
+                </div>
+                <div class="mirror-reflection">
+                    <img src="627902480_892989716930199_8455521140445416770_n.jpg" alt="Reflection">
+                </div>
+            </div>
+
+            <div class="gallery-item tilt-card" data-tilt>
+                <div class="card-container">
+                    <img src="628031479_888057813966407_3965567466740666121_n.jpg" alt="Sonam Photo 3">
+                    <div class="card-overlay">
+                        <h3>Amazing Grace</h3>
+                        <p>Discover more</p>
+                    </div>
+                    <div class="card-shine"></div>
+                    <div class="card-border"></div>
+                </div>
+                <div class="mirror-reflection">
+                    <img src="628031479_888057813966407_3965567466740666121_n.jpg" alt="Reflection">
+                </div>
+            </div>
+
+            <div class="gallery-item tilt-card" data-tilt>
+                <div class="card-container">
+                    <img src="629295961_26209903478605424_355588507229862224_n.jpg" alt="Sonam Photo 4">
+                    <div class="card-overlay">
+                        <h3>Radiant Beauty</h3>
+                        <p>Experience 3D</p>
+                    </div>
+                    <div class="card-shine"></div>
+                    <div class="card-border"></div>
+                </div>
+                <div class="mirror-reflection">
+                    <img src="629295961_26209903478605424_355588507229862224_n.jpg" alt="Reflection">
+                </div>
+            </div>
+
+            <div class="gallery-item tilt-card" data-tilt>
+                <div class="card-container">
+                    <img src="630125349_2085674625527572_5746187950318147462_n.jpg" alt="Sonam Photo 5">
+                    <div class="card-overlay">
+                        <h3>Elegant Soul</h3>
+                        <p>See the magic</p>
+                    </div>
+                    <div class="card-shine"></div>
+                    <div class="card-border"></div>
+                </div>
+                <div class="mirror-reflection">
+                    <img src="630125349_2085674625527572_5746187950318147462_n.jpg" alt="Reflection">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="about-content">
+            <div class="about-text">
+                <h2 class="about-title">About Sonam</h2>
+                <p class="about-description">
+                    Welcome to my stunning 3D photo gallery! Each photo tells a unique story, 
+                    captured with elegance and grace. Experience the magic of modern 3D web design 
+                    as you explore these beautiful moments.
+                </p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="5">0</span>
+                        <span class="stat-label">Photos</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="100">0</span>
+                        <span class="stat-label">3D Effects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="1000">0</span>
+                        <span class="stat-label">Smiles</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-visual">
+                <div class="photo-frame">
+                    <img src="625146234_908660075194043_3312844751090318773_n.jpg" alt="Sonam Featured">
+                    <div class="frame-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="contact-content">
+            <h2 class="contact-title">Get In Touch</h2>
+            <p class="contact-subtitle">Feel free to reach out</p>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" required>
+                    <label for="name">Your Name</label>
+                    <div class="input-glow"></div>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" required>
+                    <label for="email">Your Email</label>
+                    <div class="input-glow"></div>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                    <label for="message">Your Message</label>
+                    <div class="input-glow"></div>
+                </div>
+                <button type="submit" class="submit-btn">
+                    <span>Send Message</span>
+                    <div class="btn-glow"></div>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h3>SONAM</h3>
+            <p>Experience the magic of 3D web design</p>
+            <div class="social-links">
+                <a href="#" class="social-link">FB</a>
+                <a href="https://www.instagram.com/pelmo004/" class="social-link">IG</a>
+                <a href="#" class="social-link">TW</a>
+                <a href="#" class="social-link">LI</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SONAM. All rights reserved.</p>
+            <p>Developed by Hero Ritik</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">×</button>
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="Lightbox Image">
+            <div class="lightbox-controls">
+                <button id="rotateLeft">↺</button>
+                <button id="zoomIn">+</button>
+                <button id="zoomOut">-</button>
+                <button id="rotateRight">↻</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Particles Container -->
+    <div class="particles" id="particles"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
